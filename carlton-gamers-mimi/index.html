@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Carlton Gamers Mimi</title>
+  <style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #001f3f; /* dark blue */
+    color: #eee;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    position: relative;
+  }
+
+  h1 {
+    color: #00ffcc;
+    margin-top: 50px;
+  }
+
+  .game-box {
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #00ffcc;
+    width: 300px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+  }
+
+  button {
+    padding: 10px 20px;
+    background: #00ffcc;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #001f3f;
+    font-weight: bold;
+  }
+
+  button:hover {
+    background: #00cc99;
+  }
+
+  /* Watermark */
+  .watermark {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    middle: 10px;
+    font-size: 72px;
+    color: rgba(255,255,255,0.1);
+    transform: rotate(-20deg);
+    pointer-events: none;
+    user-select: none;
+  }
+    </style>  
+</style>
+</head>
+<body>
+  <h1>Welcome to Carlton Gamers Mimi 🎮</h1>
+  <p>Your hub for fun browser games!</p>
+<div class="watermark">Carlton</div>
+
+  <div class="game-box">
+    <h2><a href="https://ankergames.net/" target="_blank">Go to Carlton's official page</a></h2>
+    <button onclick="alert('You clicked the game!')">Play</button>
+  </div>
+</body>
+</html>
+<div class="game-box">
+  <h2>Game Hub</h2>
+  <p>Click below to explore more games:</p>
+  <a href="https://ankergames.net/" target="_blank">Visit Game Hub</a>
+</div>
+<div class="game-box">
+  <h2>Game 1: Play Me</h2>
+  <button onclick="window.location.href='https://examplegamesite.com';">Download All Games free sponsered by Carlton</button>
+</div>
